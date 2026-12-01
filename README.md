@@ -11,4 +11,4 @@ Ouvrez ensuite http://app-name:808X dans votre navigateur.
 ## Binôme
 
 - Élève 1 : Hanna
-- Élève 2 : Abel
+- Élève 2 : Abdelamid Abaoud
